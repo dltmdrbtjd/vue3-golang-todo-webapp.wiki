@@ -1,3 +1,3 @@
 # Convenience-Tools
-### 🤔 why ?
-- <a href="#">개발하게된 계기</a>
+### 🤔 개발과정 ?
+- <a href="#">고민</a>
